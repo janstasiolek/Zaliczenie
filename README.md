@@ -1,2 +1,1 @@
-# Zaliczenie
-Git kolokwium
+Jan Stasiołek
